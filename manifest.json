@@ -1,0 +1,9 @@
+{
+  "name": "Sorteos 1:18",
+  "short_name": "Sorteos",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f1519",
+  "theme_color": "#0f1519",
+  "icons": [{ "src": "icono.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
